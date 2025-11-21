@@ -1,16 +1,22 @@
 ## Hi there 👋
 
-<!--
-**martinadaniello1/martinadaniello1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```yaml
+name: Martina D'Aniello
+located_in: Avellino, Italy
+education:
+  [
+    "Master's in Information Engineering for Digital Medicine",
+    "Bachelor's in Computer Engineering",
+  ]
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+fields_of_interests:
+  [
+    "Data Science",
+    "Machine Learning",
+    "Omics Analysis",
+  ]
+
+currently_learning: ["LLMs, NLPs, and RAG"]
+hobbies: ["Reading", "Baking", "Ukulele", "TV series"]
+```
